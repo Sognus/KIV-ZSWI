@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" style="-fx-background-color: transparent; -fx-border-color: transparent;" xmlns="http://javafx.com/javafx/0" xmlns:fx="http://javafx.com/fxml/1" fx:controller="zswi.view.item.ItemOverview">
+   <children>
+      <HBox alignment="CENTER_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="5.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <SplitPane dividerPositions="0.5" style="-fx-background-color: transparent; -fx-border-color: transparent; -fx-base: #DAE8F0;" HBox.hgrow="ALWAYS">
+               <items>
+                  <TextField fx:id="keyTF" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minWidth="25.0" prefWidth="90.0" style="-fx-base: #FFFFFF; -fx-border-radius: 0; -fx-border-color: #2C3E50;" />
+                  <AnchorPane fx:id="valuePane" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" />
+               </items>
+            </SplitPane>
+            <MenuButton fx:id="itemMenuButton" mnemonicParsing="false" style="-fx-base: #DAE8F0;" text="Item Menu">
+              <items>
+                  <MenuItem fx:id="editItemMI" mnemonicParsing="false" onAction="#handleEditItem" text="Edit Item" />
+                <MenuItem fx:id="removeItemMI" mnemonicParsing="false" onAction="#handleRemoveItem" text="Remove Item" />
+              </items>
+            </MenuButton>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

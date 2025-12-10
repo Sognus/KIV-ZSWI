@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project permissions="0">
+    <Enums>
+        <Enum id="888" language="en" name="Demo číselník">
+            <EnumItem id="666" language="en" name="První :-)" value="1"/>
+            <EnumItem id="555" language="en" name="Druhý :-(" value="2"/>
+        </Enum>
+        <Enum id="0" language="en" name="oprávnění">
+            <EnumItem id="0" language="en" name="Testování" value="0"/>
+            <EnumItem id="1" language="en" name="Výroba" value="1"/>
+            <EnumItem id="2" language="en" name="Kalibrace" value="2"/>
+            <EnumItem id="3" language="en" name="Servis" value="3"/>
+            <EnumItem id="4" language="en" name="Uživatel" value="4"/>
+        </Enum>
+    </Enums>
+    <Name language="cs" value="Demo Projekt"/>
+    <Panel/>
+    <Window>
+        <Name language="cs" value="Nepoužíváný oddíl"/>
+        <Window>
+            <Name language="cs" value="Pododdíl A"/>
+        </Window>
+        <Window>
+            <Name language="cs" value="Pododdíl B"/>
+        </Window>
+    </Window>
+    <Window>
+        <Name language="cs" value="Demo Oddíl"/>
+        <Panel>
+            <Table>
+                <Items>
+                    <Enum address="9" permissions="0">
+                        <Name language="cs" value="Demo číselník"/>
+                        <enum id="888" language="en" name="Demo číselník">
+                            <EnumItem id="666" language="en" name="První :-)" value="1"/>
+                            <EnumItem id="555" language="en" name="Druhý :-(" value="2"/>
+                        </enum>
+                        <selectedItem id="666" language="en" name="První :-)" value="1"/>
+                    </Enum>
+                    <Integer format="SIGNED" length="1" value="15" address="2" permissions="0">
+                        <Name language="cs" value="Demo celé číslo"/>
+                    </Integer>
+                    <Date value="2018-05-15" format="DOTTED" address="3" permissions="0">
+                        <Name language="cs" value="Demo datum"/>
+                    </Date>
+                    <Double value="3.14159" address="4" permissions="0">
+                        <Name language="cs" value="Demo double"/>
+                    </Double>
+                    <Float value="2.718" address="5" permissions="0">
+                        <Name language="cs" value="Demo float"/>
+                    </Float>
+                    <String length="16" value="Ukazkovy projekt" address="6" permissions="0">
+                        <Name language="cs" value="Demo řetězec"/>
+                    </String>
+                    <Time value="19:47:23.995" format="CYCLE_24H" address="7" permissions="0">
+                        <Name language="cs" value="Demo čas"/>
+                    </Time>
+                    <Bit value="false" address="8" permissions="0">
+                        <Name language="cs" value="Demo bit"/>
+                    </Bit>
+                    <DateTime value="1526406444" address="10" permissions="0">
+                        <Name language="cs" value="Demo datum a čas"/>
+                    </DateTime>
+                </Items>
+                <Name language="cs" value="Demo Tabulka"/>
+            </Table>
+        </Panel>
+    </Window>
+</Project>

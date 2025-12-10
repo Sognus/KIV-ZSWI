@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane fx:id="borderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #AAB8ED;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="zswi.view.RootLayout">
+   <top>
+      <MenuBar fx:id="menuBar" BorderPane.alignment="CENTER">
+         <menus>
+            <Menu fx:id="fileMenu" mnemonicParsing="false" text="File">
+               <items>
+                  <MenuItem fx:id="newMI" mnemonicParsing="false" onAction="#handleNew" text="New" />
+                  <MenuItem fx:id="openMI" mnemonicParsing="false" onAction="#handleOpen" text="Open…" />
+                  <SeparatorMenuItem mnemonicParsing="false" />
+                  <MenuItem fx:id="saveMI" mnemonicParsing="false" onAction="#handleSaveAs" text="Save" />
+                  <MenuItem fx:id="saveAsMI" mnemonicParsing="false" onAction="#handleSaveAs" text="Save As…" />
+                  <SeparatorMenuItem mnemonicParsing="false" />
+                  <Menu fx:id="enumsMenu" mnemonicParsing="false" text="Enums">
+                    <items>
+                      <MenuItem fx:id="importEnumsMI" mnemonicParsing="false" onAction="#handleImportEnums" text="Import..." />
+                        <MenuItem fx:id="exportEnumsMI" mnemonicParsing="false" onAction="#handleExportEnums" text="Export..." />
+                        <MenuItem fx:id="solveEnumConflictsMI" mnemonicParsing="false" onAction="#handleSolveEnumConflicts" text="Solve Enum ID Conflicts" />
+                    </items>
+                  </Menu>
+                  <SeparatorMenuItem mnemonicParsing="false" />
+                  <MenuItem fx:id="QuitMi" mnemonicParsing="false" onAction="#handleExit" text="Quit" />
+               </items>
+            </Menu>
+            <Menu fx:id="viewMenu" mnemonicParsing="false" text="View">
+               <items>
+                  <MenuItem fx:id="fullscreenMI" mnemonicParsing="false" onAction="#handleFullScreen" text="Fullscreen" />
+               </items>
+            </Menu>
+            <Menu fx:id="languageMenu" mnemonicParsing="false" text="Language">
+               <items>
+                  <Menu fx:id="projectLanguageMenu" mnemonicParsing="false" text="Project" />
+                  <Menu fx:id="interfaceLanguageMenu" mnemonicParsing="false" text="Interface">
+                    <items>
+                        <MenuItem mnemonicParsing="false" onAction="#handleEnglishLoc" text="English" />
+                        <MenuItem mnemonicParsing="false" onAction="#handleCzechLoc" text="Česky" />
+                    </items>
+                  </Menu>
+               </items>
+            </Menu>
+         </menus>
+      </MenuBar>
+   </top>
+</BorderPane>
